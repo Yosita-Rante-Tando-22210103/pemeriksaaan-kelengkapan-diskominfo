@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Upload files
+uploads/*
+!uploads/index.php
+!uploads/.htaccess
+
+/development-docs
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

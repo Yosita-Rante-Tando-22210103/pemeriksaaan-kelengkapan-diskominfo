@@ -1,0 +1,56 @@
+================================================================================
+PANDUAN INSTALASI
+SISTEM PEMERIKSAAN KELENGKAPAN DOKUMEN PERIZINAN
+================================================================================
+
+PERSYARATAN:
+- PHP 7.4 atau lebih baru
+- MySQL 5.7 / MariaDB 10.3+
+- Apache di XAMPP, Laragon, atau stack sejenis
+- Browser modern
+
+LANGKAH INSTALASI:
+
+1. Ekstrak aplikasi ke folder web server, misalnya:
+   C:\xampp\htdocs\perizinan_kominfo\
+
+2. Jalankan Apache dan MySQL.
+
+3. Import database dari file:
+   db_perizinan_kominfo.sql
+
+4. Edit file `.env` di root proyek.
+   Contoh konfigurasi:
+   DB_HOST=localhost
+   DB_USER=root
+   DB_PASS=
+   DB_NAME=db_perizinan_kominfo
+   BASE_URL=http://localhost/perizinan_kominfo/
+
+5. Pastikan folder `uploads/` bisa ditulis oleh web server.
+   Windows: beri izin tulis pada folder tersebut.
+   Linux: chmod -R 755 uploads/
+
+6. Buka aplikasi lewat browser:
+   http://localhost/perizinan_kominfo/
+
+7. Login awal menggunakan akun default:
+   Admin       : admin@kominfo-tomohon.go.id / password
+   Verifikator : verifikator@kominfo-tomohon.go.id / password
+   Front Desk  : frontdesk@kominfo-tomohon.go.id / password
+
+CATATAN PENTING:
+- URL aktif memakai ekstensi `.php`.
+- Halaman publik berada di menu Beranda, Tentang Kami, dan Algoritma.
+- Folder `uploads/` memiliki landing page PHP agar tidak menampilkan listing direktori.
+- Segera ganti password default setelah instalasi selesai.
+
+TROUBLESHOOTING SINGKAT:
+- Jika database gagal di-import, cek MySQL sudah aktif.
+- Jika upload gagal, cek permission folder `uploads/` dan batas upload di `php.ini`.
+- Jika halaman error, cek log Apache/PHP dan konfigurasi `.env`.
+
+================================================================================
+VERSI DOKUMEN: 2.1.0
+TANGGAL: 2026-04-25
+================================================================================
